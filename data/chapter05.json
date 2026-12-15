@@ -1,0 +1,748 @@
+{
+  "id": "chapter05",
+  "number": 5,
+  "location": "Il fiume delle lanterne",
+  "music": "festival",
+  "terrain": {
+    "C": {
+      "name": "Altare consacrato",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "P": {
+      "name": "Sentiero",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "F": {
+      "name": "Bosco",
+      "cost": 2,
+      "defense": 2,
+      "evasion": 15,
+      "blocks_sight": 0
+    },
+    "R": {
+      "name": "Passaggio",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "W": {
+      "name": "Acqua",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "H": {
+      "name": "Santuario / altare",
+      "cost": 1,
+      "defense": 3,
+      "evasion": 10,
+      "blocks_sight": 0
+    },
+    "X": {
+      "name": "Roccia",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 1
+    }
+  },
+  "rows": [
+    "CPPPPPPPPPPPPPPPPPPP",
+    "PXPXPPPXPPPPXPPPPXPP",
+    "PPPPPPPPPPPPPPPPPPPC",
+    "RRRRRRRRRRRRRRRRRRRR",
+    "PPPPPPPPPPPPPPPPPPPP",
+    "WWWWRRWWWRRWWWRRWWWW",
+    "WWWWRRWWWRRWWWRRWWWW",
+    "PPPPPPPPPPPPPPPPPPPP",
+    "PXPXPPPXPPPPXPPPPXPP",
+    "RRRRRRRRRRRRRRRRRRRR",
+    "PPPPPPPPPPPPPPPPPPPP",
+    "RRRRRRRRRRRRRRRRRRRR"
+  ],
+  "weapons": {
+    "katana": {
+      "name": "Katana rituale",
+      "kind": "sword",
+      "power": 8,
+      "hit": 95,
+      "crit": 8,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "flame": {
+      "name": "Fiamma spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 93,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 2
+    },
+    "claw": {
+      "name": "Artiglio yokai",
+      "kind": "axe",
+      "power": 8,
+      "hit": 92,
+      "crit": 9,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "spear": {
+      "name": "Lancia",
+      "kind": "lance",
+      "power": 7,
+      "hit": 90,
+      "crit": 5,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "bow": {
+      "name": "Arco rituale",
+      "kind": "bow",
+      "power": 8,
+      "hit": 94,
+      "crit": 8,
+      "min_range": 2,
+      "max_range": 3
+    },
+    "frost": {
+      "name": "Gelo spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 90,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 3
+    },
+    "ashbolt": {
+      "name": "Fiamma di cenere",
+      "kind": "magic",
+      "power": 10,
+      "hit": 90,
+      "crit": 0,
+      "min_range": 1,
+      "max_range": 3
+    },
+    "seal": {
+      "name": "Ofuda",
+      "kind": "magic",
+      "power": 5,
+      "hit": 95,
+      "crit": 3,
+      "min_range": 1,
+      "max_range": 2
+    }
+  },
+  "abilities": {
+    "heal": {
+      "name": "Cura spirituale",
+      "effect": "heal",
+      "power": 18,
+      "range": 3,
+      "mana": 2,
+      "radius": 0,
+      "duration": 1
+    },
+    "fire": {
+      "name": "Fuoco delle anime",
+      "effect": "fire",
+      "power": 15,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "ice": {
+      "name": "Tempesta di ghiaccio",
+      "effect": "frost",
+      "power": 13,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "guard": {
+      "name": "Barriera spirituale",
+      "effect": "guard",
+      "power": 0,
+      "range": 2,
+      "mana": 2,
+      "radius": 0,
+      "duration": 2
+    }
+  },
+  "units": [
+    {
+      "id": "squire",
+      "name": "Squire",
+      "role": "Knight",
+      "side": "P",
+      "pos": [
+        9,
+        8
+      ],
+      "weapon": "katana",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 52,
+      "strength": 16,
+      "defense": 11,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        8,
+        8
+      ],
+      "weapon": "flame",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 46,
+      "strength": 13,
+      "defense": 9,
+      "speed": 10,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "smith",
+      "name": "Smith",
+      "role": "Warrior",
+      "side": "P",
+      "pos": [
+        11,
+        8
+      ],
+      "weapon": "spear",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 47,
+      "strength": 14,
+      "defense": 11,
+      "speed": 8,
+      "move": 5,
+      "max_mana": 8,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "spirit",
+      "name": "Spiritmaster",
+      "role": "Healer",
+      "side": "P",
+      "pos": [
+        10,
+        7
+      ],
+      "weapon": "seal",
+      "ability": "heal",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 43,
+      "strength": 12,
+      "defense": 9,
+      "speed": 9,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "dakki",
+      "name": "Dakki",
+      "role": "Mage",
+      "side": "A",
+      "pos": [
+        10,
+        4
+      ],
+      "weapon": "flame",
+      "ability": "fire",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 55,
+      "strength": 16,
+      "defense": 10,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "civil1",
+      "name": "Lanternaia",
+      "role": "Civilian",
+      "side": "A",
+      "pos": [
+        4,
+        4
+      ],
+      "weapon": "seal",
+      "ability": "-",
+      "profile": "civilian",
+      "rank": -1,
+      "max_hp": 36,
+      "strength": 0,
+      "defense": 7,
+      "speed": 5,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "civil2",
+      "name": "Pescatore",
+      "role": "Civilian",
+      "side": "A",
+      "pos": [
+        5,
+        3
+      ],
+      "weapon": "seal",
+      "ability": "-",
+      "profile": "civilian",
+      "rank": -1,
+      "max_hp": 36,
+      "strength": 0,
+      "defense": 7,
+      "speed": 5,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "civil3",
+      "name": "Mercante",
+      "role": "Civilian",
+      "side": "A",
+      "pos": [
+        9,
+        3
+      ],
+      "weapon": "seal",
+      "ability": "-",
+      "profile": "civilian",
+      "rank": -1,
+      "max_hp": 36,
+      "strength": 0,
+      "defense": 7,
+      "speed": 5,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "civil4",
+      "name": "Artigiana",
+      "role": "Civilian",
+      "side": "A",
+      "pos": [
+        14,
+        3
+      ],
+      "weapon": "seal",
+      "ability": "-",
+      "profile": "civilian",
+      "rank": -1,
+      "max_hp": 36,
+      "strength": 0,
+      "defense": 7,
+      "speed": 5,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "civil5",
+      "name": "Pellegrino",
+      "role": "Civilian",
+      "side": "A",
+      "pos": [
+        15,
+        4
+      ],
+      "weapon": "seal",
+      "ability": "-",
+      "profile": "civilian",
+      "rank": -1,
+      "max_hp": 36,
+      "strength": 0,
+      "defense": 7,
+      "speed": 5,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "ash",
+      "name": "Spettro della cenere",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        8,
+        2
+      ],
+      "weapon": "ashbolt",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 27,
+      "strength": 8,
+      "defense": 4,
+      "speed": 7,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "wraith1",
+      "name": "Spettro della cenere",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        4,
+        2
+      ],
+      "weapon": "ashbolt",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 27,
+      "strength": 8,
+      "defense": 4,
+      "speed": 7,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "wraith2",
+      "name": "Spettro della cenere",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        15,
+        2
+      ],
+      "weapon": "ashbolt",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 27,
+      "strength": 8,
+      "defense": 4,
+      "speed": 7,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "wraith3",
+      "name": "Spettro della cenere",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        16,
+        7
+      ],
+      "weapon": "ashbolt",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 27,
+      "strength": 8,
+      "defense": 4,
+      "speed": 7,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "wave",
+      "name": "Spettro della cenere",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        19,
+        7
+      ],
+      "weapon": "ashbolt",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 25,
+      "strength": 8,
+      "defense": 4,
+      "speed": 7,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "intro",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Mizunose, la sera dopo. Il festival ricorda i morti del villaggio e accompagna le anime verso il fiume."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Le lanterne portano i nomi di chi ci ha lasciato. Mia madre diceva che il fiume sa trovare la strada."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Anche dopo che chi ricordava quei nomi è morto?"
+        },
+        {
+          "speaker": "Squire",
+          "text": "Allora qualcun altro li ricorderà. Non tutti, forse. Ma abbastanza."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Che strano. Per voi la morte è una fine. Per alcuni è una porta che non si chiude mai."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Parli come se lo sapessi."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Ho conosciuto persone che non potevano andarsene. Vedere tutto cambiare senza poter cambiare con il resto del mondo... non è un dono."
+        },
+        {
+          "speaker": "Smith",
+          "text": "Squire! Gli spettri della cenere stanno aggredendo la gente sul fiume!"
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Sono spiriti minori, attirati dal dolore dei vivi e dalle offerte. Non obbediscono a nessuno. Stanno cercando di nutrirsi delle anime dei pellegrini."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Porta la gente in salvo. Io difenderò il ponte."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Non sei una guerriera!"
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Non lasciarmi il tempo di spiegare. Difendi il passaggio."
+        },
+        {
+          "speaker": "Spiritmaster",
+          "text": "Le fiamme arrivano a tre caselle. Aprite un passaggio e usate barriere o cure per chi resta esposto."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Porta in salvo quattro civili su cinque. Nella fase alleata seguiranno i percorsi indicati verso l’uscita dorata a sud."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "first_safe",
+      "event": "evacuate",
+      "subject": "*",
+      "threshold": 1,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Spiritmaster",
+          "text": "Il primo civile è in salvo. Gli altri devono raggiungere la stessa zona dorata."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Non serve inseguire tutte le ombre. Proteggiamo chi sta attraversando."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "flame",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Squire",
+          "text": "Dakki! Quelle fiamme..."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Una tecnica che mi ha insegnato qualcuno molto tempo fa."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Non importa, per ora. Hai salvato quella donna."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "win",
+      "event": "victory",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Gli Shiranui accompagnano i civili oltre il ponte e mettono in sicurezza la riva. Le lanterne rimaste galleggiano verso il mare."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Ne ho visti bruciare, di villaggi. Di solito non mi fermo. Quel bambino mi ha fatto perdere un sacco di tempo."
+        },
+        {
+          "speaker": "Squire",
+          "text": "E allora non hai aspettato che qualcun altro lo salvasse."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Non sono la persona che credi."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Non devi raccontarmi tutto ora. Ma la prossima volta, non mentirmi."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Lo prometto. Se ci sarà una prossima volta."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "all_safe",
+      "event": "victory",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "rescued",
+      "value": 5,
+      "lines": [
+        {
+          "speaker": "Smith",
+          "text": "Tutti e cinque sono al sicuro. Non abbiamo perso nessuno."
+        },
+        {
+          "speaker": "Squire",
+          "text": "È per questo che combattiamo."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "lose",
+      "event": "defeat",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "La via di evacuazione è perduta. Riprova a proteggere i civili prima di inseguire gli spettri."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "aid_civilians",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "mercy",
+      "value": 1,
+      "choices": [],
+      "lines": [
+        {
+          "speaker": "Lanternaia",
+          "text": "Ho seguito il sentiero che avete fatto sgomberare ieri. Da questa riva posso guidare gli altri verso le luci."
+        }
+      ]
+    },
+    {
+      "id": "aid_scout",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "mercy",
+      "value": 0,
+      "choices": [],
+      "lines": [
+        {
+          "speaker": "Smith",
+          "text": "La pattuglia di ieri ha trovato un passaggio tra le rocce. Stanno ostacolando gli spettri a est. Abbiamo un turno in più."
+        }
+      ]
+    }
+  ],
+  "lessons": [],
+  "reinforcements": {
+    "wave": 2
+  },
+  "protect": [],
+  "resonance": false,
+  "phase_hp": 0,
+  "title": "Il festival delle mille lanterne",
+  "hero": "squire",
+  "boss": "ash",
+  "seed": 53,
+  "turn_limit": 24,
+  "era": "modern",
+  "objective": "evacuate",
+  "light": "night",
+  "goal": [
+    10,
+    11
+  ],
+  "goal_radius": 3,
+  "goal_count": 4,
+  "choice_aid": {
+    "flag": "mercy",
+    "civilian": "civil1",
+    "safe_position": [
+      4,
+      7
+    ],
+    "reinforcement": "wave"
+  },
+  "escort": {
+    "danger_cost": 3
+  }
+}

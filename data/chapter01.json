@@ -1,0 +1,728 @@
+{
+  "id": "chapter01",
+  "number": 1,
+  "location": "Santuario Shiranui",
+  "music": "shiranui",
+  "terrain": {
+    "C": {
+      "name": "Altare consacrato",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "P": {
+      "name": "Sentiero",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "F": {
+      "name": "Bosco",
+      "cost": 2,
+      "defense": 2,
+      "evasion": 15,
+      "blocks_sight": 0
+    },
+    "R": {
+      "name": "Passaggio",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "W": {
+      "name": "Acqua",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "H": {
+      "name": "Santuario / altare",
+      "cost": 1,
+      "defense": 3,
+      "evasion": 10,
+      "blocks_sight": 0
+    },
+    "X": {
+      "name": "Roccia",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 1
+    }
+  },
+  "rows": [
+    "PPPPPPPPPPPPP",
+    "PPPPPPPPPPPPP",
+    "PPFPPPPPPPPFP",
+    "PFPFPPCPPPPFP",
+    "PPPPPPPPPPPPP",
+    "FPPPPPPPPPPPP",
+    "PFPPPPPPPFPFP",
+    "PPPPPPPPPPPPP",
+    "PPPFPPPPPPFFP",
+    "PPPPPPRPPFPFP",
+    "PPFPPPRPFPPFP",
+    "PFPPPPRPPPPFP",
+    "PPPPPPRPPPPPP",
+    "PPFPFPRPPPPPP",
+    "PPPPPRHRPPPFP",
+    "PFPPFPRPPPPPP",
+    "PPPPPPRPPPPPP",
+    "PPPPPPRPPPPPP"
+  ],
+  "weapons": {
+    "katana": {
+      "name": "Katana rituale",
+      "kind": "sword",
+      "power": 8,
+      "hit": 95,
+      "crit": 8,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "flame": {
+      "name": "Fiamma spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 93,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 2
+    },
+    "claw": {
+      "name": "Artiglio yokai",
+      "kind": "axe",
+      "power": 8,
+      "hit": 92,
+      "crit": 9,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "spear": {
+      "name": "Lancia",
+      "kind": "lance",
+      "power": 7,
+      "hit": 90,
+      "crit": 5,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "bow": {
+      "name": "Arco rituale",
+      "kind": "bow",
+      "power": 8,
+      "hit": 94,
+      "crit": 8,
+      "min_range": 2,
+      "max_range": 3
+    },
+    "frost": {
+      "name": "Gelo spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 90,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 3
+    },
+    "seal": {
+      "name": "Ofuda",
+      "kind": "magic",
+      "power": 5,
+      "hit": 95,
+      "crit": 3,
+      "min_range": 1,
+      "max_range": 2
+    }
+  },
+  "abilities": {
+    "heal": {
+      "name": "Cura spirituale",
+      "effect": "heal",
+      "power": 18,
+      "range": 3,
+      "mana": 2,
+      "radius": 0,
+      "duration": 1
+    },
+    "fire": {
+      "name": "Fuoco delle anime",
+      "effect": "fire",
+      "power": 15,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "ice": {
+      "name": "Tempesta di ghiaccio",
+      "effect": "frost",
+      "power": 13,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "guard": {
+      "name": "Barriera spirituale",
+      "effect": "guard",
+      "power": 0,
+      "range": 2,
+      "mana": 2,
+      "radius": 0,
+      "duration": 2
+    }
+  },
+  "units": [
+    {
+      "id": "founder",
+      "name": "Fondatore",
+      "role": "Knight",
+      "side": "P",
+      "pos": [
+        6,
+        14
+      ],
+      "weapon": "katana",
+      "ability": "fire",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 50,
+      "strength": 16,
+      "defense": 11,
+      "speed": 10,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "smith",
+      "name": "Smith",
+      "role": "Warrior",
+      "side": "P",
+      "pos": [
+        5,
+        15
+      ],
+      "weapon": "spear",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 47,
+      "strength": 14,
+      "defense": 11,
+      "speed": 8,
+      "move": 5,
+      "max_mana": 8,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "spirit",
+      "name": "Spiritmaster",
+      "role": "Healer",
+      "side": "P",
+      "pos": [
+        7,
+        15
+      ],
+      "weapon": "seal",
+      "ability": "heal",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 43,
+      "strength": 12,
+      "defense": 9,
+      "speed": 9,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "solitaire",
+      "name": "Solitaire",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        4,
+        14
+      ],
+      "weapon": "flame",
+      "ability": "fire",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 44,
+      "strength": 14,
+      "defense": 9,
+      "speed": 10,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "wraith",
+      "name": "Oboro-Guruma",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        6,
+        12
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 0,
+      "max_hp": 30,
+      "strength": 15,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "spider",
+      "name": "Tsuchigumo",
+      "role": "Warrior",
+      "side": "E",
+      "pos": [
+        5,
+        12
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 1,
+      "max_hp": 15,
+      "strength": 10,
+      "defense": 6,
+      "speed": 8,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "tengu",
+      "name": "Tengu",
+      "role": "Archer",
+      "side": "E",
+      "pos": [
+        6,
+        10
+      ],
+      "weapon": "bow",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 2,
+      "max_hp": 32,
+      "strength": 10,
+      "defense": 5,
+      "speed": 9,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "gasha",
+      "name": "Gashadokuro",
+      "role": "General",
+      "side": "E",
+      "pos": [
+        6,
+        9
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 4,
+      "max_hp": 42,
+      "strength": 11,
+      "defense": 7,
+      "speed": 5,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "intro",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Il santuario Shiranui sorge fra il bosco e il villaggio. Quella notte, per le famiglie in cammino, era l’unica via per raggiungere il riparo.",
+          "earlier_speaker": "Fondatore",
+          "earlier_text": "Siamo in quattro. Tenete il sentiero e il santuario fino all’alba.",
+          "text_since_save_version": 5
+        },
+        {
+          "speaker": "Smith",
+          "text": "Ho appeso la lanterna al portale. Era di mio fratello. Gli indicava la via di casa, ai tempi della guerra.",
+          "earlier_speaker": "Spiritmaster",
+          "earlier_text": "Ho consacrato le lame di Smith. Vediamo se il nostro stile può davvero recidere le catene dei morti.",
+          "text_since_save_version": 5
+        },
+        {
+          "speaker": "Solitaire",
+          "text": "Il carro si avvicina. Sono i Mayakashi. Se passano sotto il portale, raggiungono le famiglie ancora sul sentiero.",
+          "earlier_speaker": "Smith",
+          "earlier_text": "Ho finito di temprare l’acciaio. Li sento già sul sentiero.",
+          "text_since_save_version": 5
+        },
+        {
+          "speaker": "Spiritmaster",
+          "text": "Le lame che hai forgiato sono consacrate, Smith. Portiamo prima in salvo chi è rimasto indietro.",
+          "earlier_speaker": "Smith",
+          "earlier_text": "Mi hanno portato via mio fratello. Da allora forgio le lame che avrei voluto avere quel giorno.",
+          "text_since_save_version": 5
+        },
+        {
+          "speaker": "Fondatore",
+          "text": "Tenete il sentiero fino all’alba. Smith, proteggimi con la barriera. Io fermo il carro.",
+          "earlier_text": "Resistiamo due turni o respingiamo tutti gli assalitori. Smith, comincia dalla barriera. Io tengo la prima linea.",
+          "text_since_save_version": 5
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "mid",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Tengu",
+          "text": "Una scintilla umana contro la notte? La tua ostinazione è quasi commovente."
+        },
+        {
+          "speaker": "Fondatore",
+          "text": "Non combatto per spegnere gli spiriti. Combatto perché i vivi possano scegliere il loro destino."
+        },
+        {
+          "speaker": "Spiritmaster",
+          "text": "Un uomo del villaggio ha obbedito alle voci. Era convinto di difendere la sua famiglia."
+        },
+        {
+          "speaker": "Fondatore",
+          "text": "La paura sa indossare la maschera del dovere. È quella la battaglia che non dobbiamo perdere."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "boss",
+      "event": "attack",
+      "subject": "gasha",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Gashadokuro",
+          "text": "Anche se le mie ossa cadono, la notte ne raccoglierà altre."
+        },
+        {
+          "speaker": "Fondatore",
+          "text": "Allora le separeremo dal rancore, una per una."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "win",
+      "event": "victory",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Al sorgere del sole un’altra lanterna rispose dalla riva opposta. Anche l’ultima famiglia era in salvo. Nei mesi che seguirono i Mayakashi tornarono e ferirono il Fondatore in un agguato.",
+          "earlier_text": "Il santuario ha resistito. I guerrieri si ritirano prima del prossimo assalto. Ma nei mesi successivi, i Mayakashi radunano un esercito e tendono un agguato al fondatore.",
+          "text_since_save_version": 5
+        },
+        {
+          "speaker": "Fondatore",
+          "text": "Se il mio corpo non potrà tornare, custodite la lama. Non lasciate che l’odio diventi il nostro maestro."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Il Fondatore morì. Il suo spirito rimase nella katana, che gli Shiranui chiamarono Spectralsword. Anche i Mayakashi persero gran parte del loro potere.",
+          "earlier_text": "Il fondatore cade; il suo spirito viene imprigionato nella Spectralsword. Anche gli yokai perdono gran parte del loro potere.",
+          "text_since_save_version": 5
+        },
+        {
+          "speaker": "Spiritmaster",
+          "text": "La sua voce rimane. Porteremo avanti il suo insegnamento."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "lose",
+      "event": "defeat",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Il cammino si interrompe qui. Riprendi la battaglia e riscrivi il destino."
+        }
+      ],
+      "choices": []
+    }
+  ],
+  "lessons": [
+    {
+      "side": "P",
+      "action": "skill",
+      "actor": "smith",
+      "target": "founder",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "La barriera di Smith|La barriera dà 4 punti difesa al Fondatore per 2 turni. Costa 2 punti mana.|Seleziona Smith, usa Barriera spirituale e scegli il Fondatore."
+    },
+    {
+      "side": "P",
+      "action": "move",
+      "actor": "founder",
+      "target": "",
+      "pos": [
+        6,
+        13
+      ],
+      "hint": "Un passo sul sentiero|La katana colpisce a una casella. Avvicina il Fondatore al carro spettrale.|Seleziona il Fondatore e raggiungi la casella dorata accanto a Oboro-Guruma."
+    },
+    {
+      "side": "P",
+      "action": "attack",
+      "actor": "founder",
+      "target": "wraith",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Prevedi il contrattacco|Guarda i danni e la risposta di Oboro-Guruma prima di confermare. La barriera attutisce il colpo.|Con il Fondatore, scegli Attacca, seleziona Oboro-Guruma e conferma."
+    },
+    {
+      "side": "P",
+      "action": "move",
+      "actor": "spirit",
+      "target": "",
+      "pos": [
+        7,
+        14
+      ],
+      "hint": "Avvicina Spiritmaster|La cura raggiunge un alleato entro tre caselle.|Sposta Spiritmaster sulla casella evidenziata per raggiungere il Fondatore con la cura."
+    },
+    {
+      "side": "P",
+      "action": "skill",
+      "actor": "spirit",
+      "target": "founder",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Cura il Fondatore|Per 2 PM Spiritmaster può ripristinare fino a 18 PS.|Con Spiritmaster, scegli Cura spirituale e conferma il Fondatore come bersaglio."
+    },
+    {
+      "side": "P",
+      "action": "move",
+      "actor": "solitaire",
+      "target": "",
+      "pos": [
+        5,
+        13
+      ],
+      "hint": "Prepara il fuoco|Da qui Solitaire avrà entrambi gli spettri a portata della stessa abilità.|Muovi Solitaire sulla casella dorata."
+    },
+    {
+      "side": "P",
+      "action": "skill",
+      "actor": "solitaire",
+      "target": "wraith",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Due bersagli con una fiamma|Fuoco delle anime colpisce il bersaglio e i nemici nelle caselle adiacenti.|Scegli Fuoco delle anime con Solitaire. Seleziona Oboro-Guruma e conferma."
+    },
+    {
+      "side": "P",
+      "action": "endturn",
+      "actor": "",
+      "target": "",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Fine fase|Ora tocca ai nemici. Potrai dare nuovi ordini dal turno successivo.|Premi Fine fase e osserva le mosse dei nemici."
+    },
+    {
+      "side": "E",
+      "action": "attack",
+      "actor": "tengu",
+      "target": "founder",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "side": "E",
+      "action": "move",
+      "actor": "gasha",
+      "target": "",
+      "pos": [
+        5,
+        11
+      ],
+      "hint": ""
+    },
+    {
+      "side": "E",
+      "action": "wait",
+      "actor": "gasha",
+      "target": "",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "side": "E",
+      "action": "endturn",
+      "actor": "",
+      "target": "",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "side": "P",
+      "action": "move",
+      "actor": "spirit",
+      "target": "",
+      "pos": [
+        7,
+        13
+      ],
+      "hint": "Intercetta il ritorno|Il numero sulla mappa indica tra quanti turni tornerà Oboro-Guruma.|Sposta Spiritmaster sulla casella dorata, vicino allo spirito di Oboro-Guruma."
+    },
+    {
+      "side": "P",
+      "action": "banish",
+      "actor": "spirit",
+      "target": "wraith",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Purifica Oboro-Guruma|La purificazione costa 2 PM. Lo spirito sulla mappa non potrà tornare.|Con Spiritmaster, scegli Purifica / eredita, seleziona lo spirito di Oboro-Guruma e conferma."
+    },
+    {
+      "side": "P",
+      "action": "skill",
+      "actor": "founder",
+      "target": "gasha",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Ferma Gashadokuro|La fiamma aggira la sua difesa e lo lascia in fiamme.|Con il Fondatore, usa Fuoco delle anime contro Gashadokuro."
+    },
+    {
+      "side": "P",
+      "action": "wait",
+      "actor": "smith",
+      "target": "",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Smith resta di guardia|Attendi spende la sua azione. Puoi ancora comandare Solitaire.|Seleziona Smith e scegli Attendi."
+    },
+    {
+      "side": "P",
+      "action": "wait",
+      "actor": "solitaire",
+      "target": "",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Solitaire resta al sicuro|Hai coperto il sentiero. Tieni Solitaire fuori dalla linea di tiro.|Seleziona Solitaire e scegli Attendi."
+    },
+    {
+      "side": "P",
+      "action": "endturn",
+      "actor": "",
+      "target": "",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": "Difendi il santuario fino all’alba|Supera questa fase nemica per completare la difesa.|Premi Fine fase per concludere la difesa."
+    },
+    {
+      "side": "E",
+      "action": "endturn",
+      "actor": "",
+      "target": "",
+      "pos": [
+        0,
+        0
+      ],
+      "hint": ""
+    }
+  ],
+  "reinforcements": {},
+  "protect": [],
+  "resonance": false,
+  "phase_hp": 0,
+  "title": "La spada senza alba",
+  "hero": "founder",
+  "boss": "gasha",
+  "seed": 45,
+  "turn_limit": 40,
+  "era": "ancient",
+  "objective": "survive",
+  "light": "cycle",
+  "goal": [
+    6,
+    14
+  ],
+  "goal_radius": 0,
+  "goal_count": 2,
+  "guided_commands": 3,
+  "next_hint": "Ora decidi tu. Spiritmaster può curare a distanza e Solitaire può colpire più spettri con il fuoco."
+}

@@ -1,0 +1,667 @@
+{
+  "id": "chapter09",
+  "number": 9,
+  "location": "La soglia",
+  "music": "alliance",
+  "terrain": {
+    "C": {
+      "name": "Altare consacrato",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "P": {
+      "name": "Sentiero",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "F": {
+      "name": "Bosco",
+      "cost": 2,
+      "defense": 2,
+      "evasion": 15,
+      "blocks_sight": 0
+    },
+    "R": {
+      "name": "Passaggio",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "W": {
+      "name": "Acqua",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "H": {
+      "name": "Santuario / altare",
+      "cost": 1,
+      "defense": 3,
+      "evasion": 10,
+      "blocks_sight": 0
+    },
+    "X": {
+      "name": "Roccia",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 1
+    }
+  },
+  "rows": [
+    "PPPPPPFPPPPPFPRPPPPFPP",
+    "PPPPPPFPPPPPFFRPFPPPPP",
+    "PPPPPPPPPFPCPPRPPFPPPP",
+    "PPPPPPHPPHFPHPRHPPPPPP",
+    "PPPPPPPPFPPPPPRPPPPPPP",
+    "PPFPPPPFPPFPPFRFFPPFPP",
+    "PPPPPPPPPPPPPPRPPPPPPP",
+    "RRRRRRRRRRRRRRHRRRRRRR",
+    "PPPPPPPPPPPPPPRPPPPPPP",
+    "PPFPPFPPFPPPPPRPPPPPPP",
+    "PPPPPPPPPPFPPPRPFPPPPP",
+    "PPPPPPHPFHPPHFRHPPPPPP",
+    "PPPPPPPPPPFPPFRPPFPPPP",
+    "PPPFFPPPPPPPFFRPPPPFCP",
+    "PPPPPPPFPPPPPPRPPPPPPP"
+  ],
+  "weapons": {
+    "katana": {
+      "name": "Katana rituale",
+      "kind": "sword",
+      "power": 8,
+      "hit": 95,
+      "crit": 8,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "flame": {
+      "name": "Fiamma spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 93,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 2
+    },
+    "claw": {
+      "name": "Artiglio yokai",
+      "kind": "axe",
+      "power": 8,
+      "hit": 92,
+      "crit": 9,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "spear": {
+      "name": "Lancia",
+      "kind": "lance",
+      "power": 7,
+      "hit": 90,
+      "crit": 5,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "bow": {
+      "name": "Arco rituale",
+      "kind": "bow",
+      "power": 8,
+      "hit": 94,
+      "crit": 8,
+      "min_range": 2,
+      "max_range": 3
+    },
+    "frost": {
+      "name": "Gelo spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 90,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 3
+    },
+    "seal": {
+      "name": "Ofuda",
+      "kind": "magic",
+      "power": 5,
+      "hit": 95,
+      "crit": 3,
+      "min_range": 1,
+      "max_range": 2
+    }
+  },
+  "abilities": {
+    "heal": {
+      "name": "Cura spirituale",
+      "effect": "heal",
+      "power": 18,
+      "range": 3,
+      "mana": 2,
+      "radius": 0,
+      "duration": 1
+    },
+    "fire": {
+      "name": "Fuoco delle anime",
+      "effect": "fire",
+      "power": 15,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "ice": {
+      "name": "Tempesta di ghiaccio",
+      "effect": "frost",
+      "power": 13,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "guard": {
+      "name": "Barriera spirituale",
+      "effect": "guard",
+      "power": 0,
+      "range": 2,
+      "mana": 2,
+      "radius": 0,
+      "duration": 2
+    }
+  },
+  "units": [
+    {
+      "id": "yoko",
+      "name": "Yoko",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        3,
+        7
+      ],
+      "weapon": "flame",
+      "ability": "fire",
+      "profile": "aggressive",
+      "rank": 3,
+      "max_hp": 52,
+      "strength": 16,
+      "defense": 10,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "squire",
+      "name": "Squire",
+      "role": "Knight",
+      "side": "P",
+      "pos": [
+        2,
+        6
+      ],
+      "weapon": "flame",
+      "ability": "fire",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 52,
+      "strength": 16,
+      "defense": 11,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        2,
+        8
+      ],
+      "weapon": "flame",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 46,
+      "strength": 13,
+      "defense": 9,
+      "speed": 10,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "hajun",
+      "name": "Hajun",
+      "role": "Archer",
+      "side": "P",
+      "pos": [
+        3,
+        5
+      ],
+      "weapon": "bow",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 45,
+      "strength": 14,
+      "defense": 9,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "mayakashi",
+      "form_ability": "guard",
+      "form_rank": 2,
+      "form_name": "Tengu"
+    },
+    {
+      "id": "spirit",
+      "name": "Spiritmaster",
+      "role": "Healer",
+      "side": "P",
+      "pos": [
+        3,
+        9
+      ],
+      "weapon": "seal",
+      "ability": "heal",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 43,
+      "strength": 12,
+      "defense": 9,
+      "speed": 9,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "wraith",
+      "name": "Ombra",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        12,
+        5
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 28,
+      "strength": 8,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "spider",
+      "name": "Eco di Tsuchigumo",
+      "role": "Warrior",
+      "side": "E",
+      "pos": [
+        13,
+        9
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 1,
+      "max_hp": 33,
+      "strength": 10,
+      "defense": 6,
+      "speed": 8,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "gasha",
+      "name": "Eco di Gashadokuro",
+      "role": "General",
+      "side": "E",
+      "pos": [
+        15,
+        4
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 4,
+      "max_hp": 42,
+      "strength": 11,
+      "defense": 7,
+      "speed": 5,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "ice",
+      "name": "Custode glaciale",
+      "role": "Mage",
+      "side": "E",
+      "pos": [
+        15,
+        10
+      ],
+      "weapon": "frost",
+      "ability": "ice",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 37,
+      "strength": 11,
+      "defense": 6,
+      "speed": 10,
+      "move": 4,
+      "max_mana": 8,
+      "potions": 0
+    },
+    {
+      "id": "wraith5",
+      "name": "Ombra",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        18,
+        7
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 28,
+      "strength": 8,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "reserve",
+      "name": "Eco del gelo",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        20,
+        7
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 29,
+      "strength": 9,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "intro",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Poco prima dell’alba mancata — Punto di vista: Yoko e Squire"
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Sulla soglia del mondo spirituale. I sopravvissuti raggiungono il vecchio varco degli Shiranui: dietro di esso Yuki-Onna sta completando il rituale."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Conosco quel varco. L’ultima volta che l’abbiamo attraversato, i vostri esorcisti ci aspettavano dall’altra parte."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Questa volta lo apriremo insieme. Non significa che lascerò entrare il tuo esercito nei nostri villaggi."
+        },
+        {
+          "speaker": "Shade",
+          "text": "Il potere che hai risvegliato al santuario ha lasciato una traccia nella lama. Insieme potete spezzare il legame che alimenta il gelo."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "I miei hanno già trascorso abbastanza inverni dietro un sigillo. Non li ricondurrò lì per compiacere i tuoi maestri."
+        },
+        {
+          "speaker": "Squire",
+          "text": "E io non lascerò che si nutrano degli abitanti. Su questo non ho cambiato idea."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Nemmeno io ti ho chiesto di farlo. Per ora abbiamo un nemico in comune."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Allora pensiamo a raggiungerlo."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Portate un alleato sulle caselle dorate del varco a est. Tenetele occupate e senza nemici per due turni consecutivi."
+        },
+        {
+          "speaker": "Shade",
+          "text": "Restate vicine: due tradizioni entro due caselle aumentano la forza dei colpi."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "mid",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Squire",
+          "text": "Il cerchio non reggerà se combattiamo l’una contro l’altra."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Allora copri il fianco destro. Ti lascio decidere chi può attraversarlo."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Ti fidi di me fino a questo punto?"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Abbastanza da voltarti le spalle. Non abbastanza da consegnarti la mia lama."
+        },
+        {
+          "speaker": "Hajun",
+          "text": "Mia regina, il varco è davanti a noi. Non tutte le nostre paure erano menzogne."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Lo so. È per questo che ti chiedo di attraversarlo con me, non di inginocchiarti."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "boss",
+      "event": "attack",
+      "subject": "wraith5",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Custode glaciale",
+          "text": "Il vostro patto è una debolezza. La luce vi tradirà."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "È una scelta. Finalmente mia."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "win",
+      "event": "victory",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Spiritmaster",
+          "text": "L’altare è libero. Possiamo raggiungere il varco."
+        },
+        {
+          "speaker": "Hajun",
+          "text": "Non tutti gli yokai vogliono il mondo congelato. Io verrò con voi."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Nessuno resta indietro."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Yuki, ti raggiungeremo prima che il gelo cancelli persino i tuoi ricordi."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Quando sarà finita, non dare ordini ai miei. Sarò io a decidere cosa fare dei superstiti."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Purché domani non debba combatterli di nuovo."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "lose",
+      "event": "defeat",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Il cammino si interrompe qui. Riprendi la battaglia e riscrivi il destino."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "trust",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "mercy",
+      "value": 1,
+      "lines": [
+        {
+          "speaker": "Yoko",
+          "text": "A Mizunose hai detto che persino uno spettro merita di essere ascoltato. Per questo oggi riesco a fidarmi di te."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Non ho dimenticato la mia promessa. Difendiamo insieme il rituale."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Mi hai ascoltata anche quando sarebbe stato più semplice estrarre la spada. Non l’ho dimenticato."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "resolve",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "mercy",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Squire",
+          "text": "A Mizunose ti ho detto che avresti dovuto dimostrare di non essere una minaccia. Non mi fidavo degli spettri."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Allora lasciami dimostrarlo qui. Non voglio che Yuki congeli gli uomini o i miei compagni."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Non serve che tu rinunci a essere Mayakashi. Ti giudicherò per ciò che fai oggi."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "wave",
+      "event": "reinforcement",
+      "subject": "reserve",
+      "threshold": 3,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Yoko",
+          "text": "Yuki sta richiamando altre ombre dal varco. Le riconosco, ma non rispondono più alla mia voce."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Rimani vicino a me. Difenderemo il cerchio insieme."
+        }
+      ],
+      "choices": []
+    }
+  ],
+  "lessons": [],
+  "reinforcements": {
+    "reserve": 3
+  },
+  "protect": [
+    "squire"
+  ],
+  "resonance": 1,
+  "phase_hp": 0,
+  "title": "Un patto al crepuscolo",
+  "hero": "yoko",
+  "boss": "wraith5",
+  "seed": 51,
+  "turn_limit": 40,
+  "era": "modern",
+  "objective": "ritual",
+  "light": "night",
+  "goal": [
+    14,
+    7
+  ],
+  "goal_radius": 2,
+  "goal_count": 2
+}

@@ -1,0 +1,841 @@
+{
+  "id": "chapter10",
+  "number": 10,
+  "location": "Il mondo della notte eterna",
+  "music": "finale",
+  "terrain": {
+    "C": {
+      "name": "Altare consacrato",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "P": {
+      "name": "Sentiero",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "F": {
+      "name": "Bosco",
+      "cost": 2,
+      "defense": 2,
+      "evasion": 15,
+      "blocks_sight": 0
+    },
+    "R": {
+      "name": "Passaggio",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "W": {
+      "name": "Acqua",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "H": {
+      "name": "Santuario / altare",
+      "cost": 1,
+      "defense": 3,
+      "evasion": 10,
+      "blocks_sight": 0
+    },
+    "X": {
+      "name": "Roccia",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 1
+    }
+  },
+  "rows": [
+    "FPPPPPPPPPPPRPPPPPPPPPPPF",
+    "PPPPPPPPPPPPRPPPPPPPPPPPP",
+    "PPPPPPPPPPPPRPPPPPPPPPPPP",
+    "FPPPPPPPPPPPRPPPPPPPPPPPF",
+    "PPPPPPPPPPPPRPPPPPPPPPPPP",
+    "PPPFPFPPPPPPRPPPPPPPPFPPP",
+    "RFRRRFRRRRRRHRRRFRRFRRRFR",
+    "PPPPPFXPPFFPRPPPPPXPPPPPP",
+    "PPHPFFFFPPPPRPPPPPFPFPHPP",
+    "PPFPPPPPFPPPRPPPPPPPPPFPP",
+    "FPPPPPPPFPPPRPPPPPPPPPPPF",
+    "PPPPPPXPPPPPRCPPPPXPPPPPP",
+    "PPPFPFPPFFPPRPPPPPPPPFPPP",
+    "PFPPPPFPPPPPRPPFFPFPPPPFP",
+    "WWRRWWWWWWRRRRRWWWWWWRRWW",
+    "PPPPFPXPFFPPRPPPPPXPFPPPP",
+    "PPFPPPPPPPPPRPFFPPPFPPFPP",
+    "FPPPPPPPPPPPRPPPPPPPPPPPF",
+    "PPPPPPPPPFPPRPPFFPPPPPPPP",
+    "PPHFPPXFPPPPRPPPFPXFPFHPP",
+    "PFPPPPPPPPPPRPPFPPPPPPPFP",
+    "PPPPPPPPPPPPRPPPPPPPPPPPP",
+    "PPPPFFPPPPPPRPFPPPPPFPPPP",
+    "PPFPPPPPPPPPRPPPPPPPPPFPP",
+    "FPPPPPPPPPPPRPPPPPPPPPPPF",
+    "PPPPPPPPPPPPRPPPPPPPPPPPP",
+    "PCPPPPPPPPPPRPPPPPPPPPPPP",
+    "FPPPPPPPPPPPRPPPPPPPPPPPF"
+  ],
+  "weapons": {
+    "katana": {
+      "name": "Katana rituale",
+      "kind": "sword",
+      "power": 8,
+      "hit": 95,
+      "crit": 8,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "flame": {
+      "name": "Fiamma spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 93,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 2
+    },
+    "claw": {
+      "name": "Artiglio yokai",
+      "kind": "axe",
+      "power": 8,
+      "hit": 92,
+      "crit": 9,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "spear": {
+      "name": "Lancia",
+      "kind": "lance",
+      "power": 7,
+      "hit": 90,
+      "crit": 5,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "bow": {
+      "name": "Arco rituale",
+      "kind": "bow",
+      "power": 8,
+      "hit": 94,
+      "crit": 8,
+      "min_range": 2,
+      "max_range": 3
+    },
+    "frost": {
+      "name": "Gelo spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 90,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 3
+    },
+    "seal": {
+      "name": "Ofuda",
+      "kind": "magic",
+      "power": 5,
+      "hit": 95,
+      "crit": 3,
+      "min_range": 1,
+      "max_range": 2
+    }
+  },
+  "abilities": {
+    "heal": {
+      "name": "Cura spirituale",
+      "effect": "heal",
+      "power": 18,
+      "range": 3,
+      "mana": 2,
+      "radius": 0,
+      "duration": 1
+    },
+    "fire": {
+      "name": "Fuoco delle anime",
+      "effect": "fire",
+      "power": 15,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "ice": {
+      "name": "Tempesta di ghiaccio",
+      "effect": "frost",
+      "power": 13,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "guard": {
+      "name": "Barriera spirituale",
+      "effect": "guard",
+      "power": 0,
+      "range": 2,
+      "mana": 2,
+      "radius": 0,
+      "duration": 2
+    }
+  },
+  "units": [
+    {
+      "id": "squire",
+      "name": "Squire",
+      "role": "Knight",
+      "side": "P",
+      "pos": [
+        12,
+        21
+      ],
+      "weapon": "flame",
+      "ability": "fire",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 52,
+      "strength": 16,
+      "defense": 11,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "yoko",
+      "name": "Yoko",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        11,
+        22
+      ],
+      "weapon": "flame",
+      "ability": "fire",
+      "profile": "aggressive",
+      "rank": 3,
+      "max_hp": 52,
+      "strength": 16,
+      "defense": 10,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        13,
+        22
+      ],
+      "weapon": "flame",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 46,
+      "strength": 13,
+      "defense": 9,
+      "speed": 10,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "hajun",
+      "name": "Hajun",
+      "role": "Archer",
+      "side": "P",
+      "pos": [
+        10,
+        21
+      ],
+      "weapon": "bow",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 45,
+      "strength": 14,
+      "defense": 9,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "mayakashi",
+      "form_ability": "guard",
+      "form_rank": 2,
+      "form_name": "Tengu"
+    },
+    {
+      "id": "spirit",
+      "name": "Spiritmaster",
+      "role": "Healer",
+      "side": "P",
+      "pos": [
+        14,
+        21
+      ],
+      "weapon": "seal",
+      "ability": "heal",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 43,
+      "strength": 12,
+      "defense": 9,
+      "speed": 9,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "oboro",
+      "name": "Oboro-Guruma",
+      "role": "Warrior",
+      "side": "P",
+      "pos": [
+        12,
+        23
+      ],
+      "weapon": "claw",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": 0,
+      "max_hp": 49,
+      "strength": 14,
+      "defense": 11,
+      "speed": 8,
+      "move": 5,
+      "max_mana": 8,
+      "potions": 2,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "wraith",
+      "name": "Eco di Oboro",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        10,
+        12
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 0,
+      "max_hp": 28,
+      "strength": 8,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "spider",
+      "name": "Eco di Tsuchigumo",
+      "role": "Warrior",
+      "side": "E",
+      "pos": [
+        14,
+        11
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 1,
+      "max_hp": 33,
+      "strength": 10,
+      "defense": 6,
+      "speed": 8,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "gasha",
+      "name": "Eco di Gashadokuro",
+      "role": "General",
+      "side": "E",
+      "pos": [
+        9,
+        9
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 4,
+      "max_hp": 42,
+      "strength": 11,
+      "defense": 7,
+      "speed": 5,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "tengu",
+      "name": "Eco di Tengu",
+      "role": "Archer",
+      "side": "E",
+      "pos": [
+        15,
+        9
+      ],
+      "weapon": "bow",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 2,
+      "max_hp": 32,
+      "strength": 10,
+      "defense": 5,
+      "speed": 9,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0
+    },
+    {
+      "id": "ice",
+      "name": "Frammento di gelo",
+      "role": "Mage",
+      "side": "E",
+      "pos": [
+        12,
+        10
+      ],
+      "weapon": "frost",
+      "ability": "ice",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 37,
+      "strength": 11,
+      "defense": 6,
+      "speed": 10,
+      "move": 4,
+      "max_mana": 8,
+      "potions": 0
+    },
+    {
+      "id": "zero",
+      "name": "Absolute Zero",
+      "form_name": "Notte Infinita",
+      "transformed": true,
+      "role": "General",
+      "side": "E",
+      "pos": [
+        12,
+        6
+      ],
+      "weapon": "frost",
+      "ability": "ice",
+      "profile": "aggressive",
+      "rank": 5,
+      "max_hp": 66,
+      "strength": 14,
+      "defense": 9,
+      "speed": 11,
+      "move": 4,
+      "max_mana": 10,
+      "potions": 0
+    },
+    {
+      "id": "echo_yoko",
+      "name": "Eco di Yoko",
+      "role": "Mage",
+      "side": "E",
+      "pos": [
+        13,
+        9
+      ],
+      "weapon": "flame",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 3,
+      "max_hp": 32,
+      "strength": 10,
+      "defense": 6,
+      "speed": 9,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "intro",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Il mondo della notte eterna — Punto di vista: Alleanza Shiranui-Mayakashi"
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Yuki-Onna vi attende nella forma di Absolute Zero. Squire e Yoko devono sopravvivere per spezzare insieme il rituale."
+        },
+        {
+          "speaker": "Absolute Zero",
+          "text": "Guardate. Nessun sole, nessuna morte per i nostri poteri. E nessun domani che possa sottrarceli."
+        },
+        {
+          "speaker": "Absolute Zero",
+          "text": "Ho dato ai ricordi della nostra stirpe una forma. Le ombre che vedete non sono i vostri compagni."
+        },
+        {
+          "speaker": "Shade",
+          "text": "Se cadono, uno spirito superiore può richiamare quello inferiore. Purificate i caduti o abbattete prima le forme superiori."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Hai confuso la libertà con l’immobilità."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Una notte eterna è una prigione anche per chi la desidera."
+        },
+        {
+          "speaker": "Absolute Zero",
+          "text": "Mi chiamavi Yuki-Musume quando serviva una ragazza innocua. Ora guardami per ciò che sono."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Ti vedo. Ed è per questo che non ti lascerò distruggere tutto."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Yuki, ricordi la prima neve dopo il mio risveglio? Hai riso perché non sapevo più il tuo nome."
+        },
+        {
+          "speaker": "Absolute Zero",
+          "text": "E io ho giurato che non avresti dovuto dimenticarlo mai più. Se la notte non finisce, nessuno ci strapperà ancora ciò che amiamo."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "mid",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Shade",
+          "text": "Il potere che ti ha sottratto alimenta il suo nucleo di gelo. Recidi il legame, Squire. Yoko potrà spezzare il nucleo."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Yoko, apriamo un passaggio verso il cuore del sigillo."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Nessuna delle due dovrà farlo da sola."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "boss",
+      "event": "attack",
+      "subject": "zero",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Absolute Zero",
+          "speaker_unit": "zero",
+          "text": "Perché proteggere chi vi ha sigillati?"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Perché un mondo immobile non ci darà mai una casa. E non sacrificherò gli spettri a un sogno che non possono più scegliere."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Le strapperò il potere che mi ha sottratto. Al resto penserai tu, Yoko."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "win",
+      "event": "victory",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Il ghiaccio si spacca sotto i piedi di Yuki-Onna. Squire recide il legame con la sua fiamma. Yoko attraversa la tempesta e le strappa il nucleo glaciale. La Notte Infinita si spezza."
+        },
+        {
+          "speaker": "Yuki-Onna",
+          "text": "Restituiscimelo. Non abbiamo atteso tutti questi secoli per mendicare un posto nel mondo degli uomini!"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "E non ti ho lasciato ricostruire il nostro esercito perché tu lo consumassi in questo modo. Guarda ciò che resta dei nostri."
+        },
+        {
+          "speaker": "Yuki-Onna",
+          "text": "Ho fatto ciò che tu non avevi più il coraggio di fare."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Hai preso una decisione per tutti noi. E quando ti ho ordinato di fermarti, hai tentato di seppellirmi con loro."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Yoko stringe il nucleo. Il fuoco spirituale lo riduce in cenere; le ombre glaciali svaniscono. Yuki-Onna tenta di richiamare il gelo, ma dalla sua mano non emerge nulla."
+        },
+        {
+          "speaker": "Yuki-Onna",
+          "text": "Mia regina..."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Hajun. Portala nelle profondità. Trenta inverni, senza poteri e senza seguaci. Voglio che li conti tutti."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Avevamo detto che non ci sarebbe stato un altro sigillo eterno."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Non sarà eterno. Ma non è libera di andarsene. Ha ancora un debito con i miei."
+        },
+        {
+          "speaker": "Yuki-Onna",
+          "text": "Quando uscirò di lì, ricorderò ogni parola."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Conto proprio su questo."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Hajun conduce via Yuki-Onna, privata anche della magia con cui avrebbe potuto spezzare le catene. Il cielo si schiarisce. La luce torna a toccare le montagne."
+        },
+        {
+          "speaker": "Shade",
+          "text": "Il varco sta cedendo. Squire, gli altri maestri vorranno sapere perché non abbiamo approfittato di questa occasione per sigillare tutti gli spettri."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Perché oggi hanno combattuto al nostro fianco. Non colpiremo chi si ritira."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Hajun ha già ricevuto l’ordine di ritirata. I miei non torneranno a marciare sui vostri villaggi. Non adesso."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Gli ultimi Mayakashi attraversano il varco. Yoko si ferma sulla soglia."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Non scambiare questa tregua per una promessa. Quando i tuoi discendenti impugneranno quella spada, potrei essere ancora io ad attenderli."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Allora farò in modo che siano all’altezza."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "...Non ne dubito."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Yoko stacca dalla propria veste un piccolo ornamento a forma di piuma, scheggiato dal gelo, e lo porge a Squire."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Perché me lo dai?"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Non cercare un significato in ogni mio gesto, Shiranui."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Addio, Dakki.",
+          "scene": {
+            "from": "Yoko",
+            "to": "Dakki"
+          }
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Addio."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Dakki attraversa il varco. Squire lo richiude dal lato umano."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Per la prima volta da secoli, gli Shiranui assistono al calare della notte senza preparare le proprie spade."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Sul fodero della Spectralsword, un piccolo ornamento si muove nel vento."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Fine — Ghost Meets Girl: il patto dell’alba."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "lose",
+      "event": "defeat",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "La battaglia è perduta. Squire e Yoko devono sopravvivere entrambe per poter spezzare il rituale. Riprova."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "phase",
+      "event": "phase",
+      "subject": "zero",
+      "threshold": 1,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Yoko",
+          "text": "Il nucleo si sta incrinando, Yuki. Lascialo. Ti porto via io.",
+          "before_reveal": true,
+          "since_save_version": 4
+        },
+        {
+          "speaker": "Absolute Zero",
+          "text": "Via, dove? Mi hai già dimenticata una volta. Terrò aperta questa notte con tutto quello che mi resta.",
+          "before_reveal": true,
+          "since_save_version": 4
+        },
+        {
+          "speaker": "Yuki-Onna, Ritus Ultimus",
+          "text": "Ritus Ultimus. Il nucleo si apre. La notte infinita è cominciata. Se volete riprendervi l’alba, venite a cercarla nel gelo.",
+          "earlier_text": "Il nucleo si apre. Se volete riprendervi l’alba, venite a cercarla nel gelo.",
+          "earlier_speaker": "Notte Infinita"
+        },
+        {
+          "speaker": "Squire",
+          "text": "Pensavi che non avrei notato che sei diventata «yoru»? E come mai hai saltato la seconda trasformazione?",
+          "since_save_version": 3,
+          "earlier_text": "Come mai hai saltato la seconda trasformazione?"
+        },
+        {
+          "speaker": "Yuki-Onna, Ritus Ultimus",
+          "text": "Prima cosa, a nessuno piacciono le seconde trasformazioni. Seconda cosa... COSA? Come fai a saperlo?",
+          "since_save_version": 3,
+          "earlier_speaker": "Notte Infinita"
+        },
+        {
+          "speaker": "Squire",
+          "text": "È su Yugipedia, nero su bianco. Oh, e questa forma non è canon.",
+          "since_save_version": 3,
+          "earlier_text": "È su Yugipedia, nero su bianco. Oh, e la forma Notte Infinita non è canon."
+        },
+        {
+          "speaker": "Yuki-Onna, Ritus Ultimus",
+          "text": "Scrivilo pure nelle note. Se riesci ancora a muovere le dita.",
+          "since_save_version": 3,
+          "earlier_speaker": "Notte Infinita"
+        },
+        {
+          "speaker": "Squire",
+          "text": "Il ghiaccio si sta propagando. Le caselle gelate ci tolgono 3 PS se ci restiamo fino all’inizio della nostra fase."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Stammi vicina. La tua fiamma e la mia notte possono ancora raggiungerla."
+        },
+        {
+          "speaker": "Shade",
+          "text": "Squire, recidi il legame vicino alla luce dorata. Yoko, quando il nucleo sarà debole, raggiungilo."
+        }
+      ],
+      "choices": []
+    }
+  ],
+  "lessons": [],
+  "reinforcements": {},
+  "protect": [
+    "yoko"
+  ],
+  "resonance": 1,
+  "phase_hp": 30,
+  "title": "L’alba che ritorna",
+  "hero": "squire",
+  "boss": "zero",
+  "seed": 52,
+  "turn_limit": 40,
+  "era": "modern",
+  "objective": "seal",
+  "light": "night",
+  "seals": {
+    "squire": [
+      12,
+      9
+    ],
+    "yoko": [
+      12,
+      6
+    ],
+    "range": 2,
+    "weak_hp": 15,
+    "thaw": [
+      [
+        11,
+        6
+      ],
+      [
+        13,
+        10
+      ]
+    ]
+  },
+  "phase_recovery": 34,
+  "ice_damage": 3,
+  "phase_form": "Y.O.R.U.",
+  "phase_title": "Yuki-Onna, Ritus Ultimus",
+  "practice_levels": {
+    "squire": 8,
+    "yoko": 5,
+    "shade": 5,
+    "spirit": 4,
+    "hajun": 5,
+    "oboro": 2
+  }
+}

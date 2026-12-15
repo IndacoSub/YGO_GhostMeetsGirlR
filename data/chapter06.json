@@ -1,0 +1,676 @@
+{
+  "id": "chapter06",
+  "number": 6,
+  "location": "Il memoriale dei Mayakashi",
+  "music": "mayakashi",
+  "terrain": {
+    "C": {
+      "name": "Altare consacrato",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "P": {
+      "name": "Sentiero",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "F": {
+      "name": "Bosco",
+      "cost": 2,
+      "defense": 2,
+      "evasion": 15,
+      "blocks_sight": 0
+    },
+    "R": {
+      "name": "Passaggio",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "W": {
+      "name": "Acqua",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "H": {
+      "name": "Santuario / altare",
+      "cost": 1,
+      "defense": 3,
+      "evasion": 10,
+      "blocks_sight": 0
+    },
+    "X": {
+      "name": "Roccia",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 1
+    }
+  },
+  "rows": [
+    "FPPPPPPPFPPPFPPFPFRPPPPPFPPP",
+    "PFPPPPPPPPPPPPCPPPRPPFPPPFPP",
+    "PPFPPPFFPPPPFPPPPPRFPPPPPPFP",
+    "PPPFPPFPHPFHPPHPPHRPPPPPPPPF",
+    "PPPPPPPPPPPPPPFPPPRPPPPPFPPP",
+    "FPPPPPFPFPPPPFPPFPRPPPPPPFPP",
+    "PFPPPPPPPPPPPPPPPPRPPPPPPPFP",
+    "RRFRRRRRRRRRRRRRRRHRRRRRRRRF",
+    "PPPFPPPPPPPPPPPPPPRPPPPPFPPP",
+    "PPPPPPPPPFPPPPPPPPRPPPPPPFPP",
+    "FPPPPPPFHPPHPPHFPHRFPPPPPPFP",
+    "PFPPPPPPPPFPPPPPFFRPPPPPPPPF",
+    "PCFPPPPPPPPPPPPFPFRPPPPPFPPP",
+    "PPPFPPPPPPFPPPPPPPFPPFPPPFPP"
+  ],
+  "weapons": {
+    "katana": {
+      "name": "Katana rituale",
+      "kind": "sword",
+      "power": 8,
+      "hit": 95,
+      "crit": 8,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "flame": {
+      "name": "Fiamma spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 93,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 2
+    },
+    "claw": {
+      "name": "Artiglio yokai",
+      "kind": "axe",
+      "power": 8,
+      "hit": 92,
+      "crit": 9,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "spear": {
+      "name": "Lancia",
+      "kind": "lance",
+      "power": 7,
+      "hit": 90,
+      "crit": 5,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "bow": {
+      "name": "Arco rituale",
+      "kind": "bow",
+      "power": 8,
+      "hit": 94,
+      "crit": 8,
+      "min_range": 2,
+      "max_range": 3
+    },
+    "frost": {
+      "name": "Gelo spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 90,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 3
+    },
+    "seal": {
+      "name": "Ofuda",
+      "kind": "magic",
+      "power": 5,
+      "hit": 95,
+      "crit": 3,
+      "min_range": 1,
+      "max_range": 2
+    }
+  },
+  "abilities": {
+    "transform": {
+      "name": "Metamorphosis",
+      "effect": "transform",
+      "power": 4,
+      "range": 0,
+      "mana": 3,
+      "radius": 0,
+      "duration": 1
+    },
+    "heal": {
+      "name": "Cura spirituale",
+      "effect": "heal",
+      "power": 18,
+      "range": 3,
+      "mana": 2,
+      "radius": 0,
+      "duration": 1
+    },
+    "fire": {
+      "name": "Fuoco delle anime",
+      "effect": "fire",
+      "power": 15,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "ice": {
+      "name": "Tempesta di ghiaccio",
+      "effect": "frost",
+      "power": 13,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "guard": {
+      "name": "Barriera spirituale",
+      "effect": "guard",
+      "power": 0,
+      "range": 2,
+      "mana": 2,
+      "radius": 0,
+      "duration": 2
+    }
+  },
+  "units": [
+    {
+      "id": "yoko",
+      "name": "Dakki",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        7,
+        7
+      ],
+      "weapon": "flame",
+      "ability": "transform",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 52,
+      "strength": 16,
+      "defense": 10,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "mayakashi",
+      "form_ability": "fire",
+      "form_rank": 3,
+      "form_name": "Yoko"
+    },
+    {
+      "id": "hajun",
+      "name": "Hajun",
+      "role": "Archer",
+      "side": "P",
+      "pos": [
+        6,
+        6
+      ],
+      "weapon": "bow",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 45,
+      "strength": 14,
+      "defense": 9,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "mayakashi",
+      "form_ability": "guard",
+      "form_rank": 2,
+      "form_name": "Tengu"
+    },
+    {
+      "id": "oboro",
+      "name": "Oboro-Guruma",
+      "role": "Warrior",
+      "side": "P",
+      "pos": [
+        6,
+        8
+      ],
+      "weapon": "claw",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": 0,
+      "max_hp": 49,
+      "strength": 14,
+      "defense": 11,
+      "speed": 8,
+      "move": 5,
+      "max_mana": 8,
+      "potions": 2,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "yuki",
+      "name": "Yuki-Musume",
+      "role": "Healer",
+      "side": "P",
+      "pos": [
+        7,
+        5
+      ],
+      "weapon": "frost",
+      "ability": "heal",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 46,
+      "strength": 13,
+      "defense": 9,
+      "speed": 10,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "mayakashi",
+      "form_ability": "heal",
+      "form_rank": 5,
+      "form_name": "Yuki-Onna"
+    },
+    {
+      "id": "spider",
+      "name": "Tsuchigumo",
+      "role": "Warrior",
+      "side": "P",
+      "pos": [
+        10,
+        7
+      ],
+      "weapon": "claw",
+      "ability": "guard",
+      "profile": "defensive",
+      "rank": 1,
+      "max_hp": 33,
+      "strength": 10,
+      "defense": 6,
+      "speed": 8,
+      "move": 4,
+      "max_mana": 6,
+      "potions": 0,
+      "tradition": "mayakashi",
+      "since_save_version": 4
+    },
+    {
+      "id": "ronin",
+      "name": "Ronin",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        15,
+        5
+      ],
+      "weapon": "spear",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 28,
+      "strength": 8,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "fanatic",
+      "name": "Custode",
+      "role": "Mage",
+      "side": "E",
+      "pos": [
+        16,
+        9
+      ],
+      "weapon": "seal",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 30,
+      "strength": 9,
+      "defense": 5,
+      "speed": 8,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "archer",
+      "name": "Sentinella",
+      "role": "Archer",
+      "side": "E",
+      "pos": [
+        18,
+        4
+      ],
+      "weapon": "bow",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 26,
+      "strength": 8,
+      "defense": 4,
+      "speed": 8,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "wraith",
+      "name": "Ombra",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        18,
+        10
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 28,
+      "strength": 8,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "gasha",
+      "name": "Gashadokuro",
+      "role": "General",
+      "side": "A",
+      "pos": [
+        12,
+        7
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 4,
+      "max_hp": 42,
+      "strength": 11,
+      "defense": 7,
+      "speed": 5,
+      "move": 3,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "intro",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Due notti dopo il festival — Punto di vista: Yoko"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Ho ricordato. Sono Dakki di giorno, Yoko quando la notte mi restituisce il mio potere. Posso richiamare la mia forma con Metamorphosis."
+        },
+        {
+          "speaker": "Hajun",
+          "text": "Il vecchio rifugio è occupato da guerrieri Shiranui e ombre impazzite. Gashadokuro ci aspetta sulla via del memoriale."
+        },
+        {
+          "speaker": "Gashadokuro",
+          "text": "Mia regina, difenderò il memoriale. I custodi vogliono distruggerlo e le ombre non rispondono più ai nostri ordini. Combatterò al vostro fianco."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "Prendete il vostro posto. La notte eterna è il destino dei Mayakashi."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Quando il sigillo ci rinchiuse, non cessammo di esistere. Ogni giorno fu uguale al precedente. Recuperiamo le memorie, poi decideremo."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "Perché gli uomini devono avere la luce e il tempo, mentre noi abbiamo solo un mondo angusto e oscuro? La notte eterna ci darebbe finalmente una casa."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Gli uomini non ci cederanno un palmo di terra per gentilezza. Ma che senso ha conquistare un mondo in cui non resta nulla da abitare?"
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "Quando il sigillo si chiuse, Hajun sparì fra le mie braccia. Non sapevo se sarebbe tornato."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Non avevo dimenticato solo il mio nome. Avevo dimenticato anche voi."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "E il piccolo cane con la giubba arancione? Quello che correva dietro a Hajun?"
+        },
+        {
+          "speaker": "Hajun",
+          "text": "Scomparso dopo l'assedio. Anche il cane blu e quella strana tartaruga. Non erano abbastanza forti per attraversare il sigillo."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Allora cercateli quando il passaggio sarà aperto. Non voglio perdere altri spettri per una guerra decisa da chi può permettersi di morire."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "È per questo che dobbiamo rendere eterna la notte, mia regina. Non dovremmo più contare chi è rimasto indietro."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Prima ritroviamo i nostri. Poi parleremo dell'eternità."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "Ecco perché non possiamo permettere un altro sole."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Portate un alleato su una casella dorata del memoriale, a est. Tenete almeno un alleato dentro e nessun nemico per due turni consecutivi. Voglio ascoltare ciò che la pietra ricorda."
+        },
+        {
+          "speaker": "Hajun",
+          "text": "Qui il memoriale ci sente. Se Tsuchigumo cade sulle pietre dorate dopo Oboro, Oboro tornerà al prossimo turno. Teniamoci pronti a dargli il cambio.",
+          "since_save_version": 4
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "memory_mercy",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "mercy",
+      "value": 1,
+      "lines": [
+        {
+          "speaker": "Yoko",
+          "text": "A Mizunose mi ha detto che persino uno spettro merita di essere ascoltato. Non riesco a togliermi quelle parole dalla testa."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "Ti ha detto così perché ti credeva umana. Non confondere la gentilezza con la fiducia."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "memory_duty",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "mercy",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Yoko",
+          "text": "A Mizunose mi ha detto che uno spettro deve dimostrare di non essere una minaccia. Curioso: gli uomini non si sottopongono mai alla stessa prova."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "Per un secolo ci hanno negato perfino l'esistenza. Non dobbiamo dimostrare niente agli Shiranui."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "mid",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Yuki-Musume",
+          "text": "La ragazza ti ha indebolita."
+        },
+        {
+          "speaker": "Yoko",
+          "text": "O forse mi ha ricordato che persino noi possiamo cambiare."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "La luce non ci perdonerà mai."
+        },
+        {
+          "speaker": "Hajun",
+          "text": "La ragazza ti ha lasciata andare, vero?"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Non sapeva chi fossi. Eppure mi ha guardata come nessuno aveva fatto per secoli."
+        },
+        {
+          "speaker": "Yuki-Musume",
+          "text": "Quando lo scoprirà, ti guarderà come tutti gli altri."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "boss",
+      "event": "attack",
+      "subject": "fanatic",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Custode",
+          "text": "Queste pietre custodiscono una maledizione. Vi ricacceremo nel mondo dei morti!"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Non permetterò che cancelliate la nostra memoria. Non siamo qui per conquistare le vostre terre."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "win",
+      "event": "victory",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Yoko",
+          "text": "Queste iscrizioni parlano di una via tra i mondi, non di una notte senza fine."
+        },
+        {
+          "speaker": "Gashadokuro",
+          "text": "Il memoriale è salvo. Resterò qui a custodirlo. Andate, mia regina."
+        },
+        {
+          "speaker": "Hajun",
+          "text": "E Yuki?"
+        },
+        {
+          "speaker": "Yoko",
+          "text": "Ha portato via la tavola con il rituale. Dobbiamo ritrovarla."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Le due guerriere si avvicinano allo stesso santuario, convinte di dover affrontare la nemica di sempre."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "lose",
+      "event": "defeat",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Il cammino si interrompe qui. Riprendi la battaglia e riscrivi il destino."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "awaken",
+      "event": "transform",
+      "subject": "yoko",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Yoko",
+          "text": "La notte mi restituisce il mio volto. Ma la scelta resta mia."
+        }
+      ],
+      "choices": []
+    }
+  ],
+  "lessons": [],
+  "reinforcements": {},
+  "protect": [],
+  "resonance": false,
+  "phase_hp": 0,
+  "title": "La memoria della volpe",
+  "hero": "yoko",
+  "boss": "fanatic",
+  "seed": 49,
+  "turn_limit": 40,
+  "era": "modern",
+  "objective": "ritual",
+  "light": "night",
+  "goal": [
+    18,
+    7
+  ],
+  "goal_radius": 2,
+  "goal_count": 2,
+  "memorial_revival": 1
+}

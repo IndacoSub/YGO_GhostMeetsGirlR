@@ -1,0 +1,612 @@
+{
+  "id": "chapter04",
+  "number": 4,
+  "location": "Mizunose",
+  "music": "shiranui",
+  "terrain": {
+    "C": {
+      "name": "Altare consacrato",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "P": {
+      "name": "Sentiero",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "F": {
+      "name": "Bosco",
+      "cost": 2,
+      "defense": 2,
+      "evasion": 15,
+      "blocks_sight": 0
+    },
+    "R": {
+      "name": "Passaggio",
+      "cost": 1,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "W": {
+      "name": "Acqua",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 0
+    },
+    "H": {
+      "name": "Santuario / altare",
+      "cost": 1,
+      "defense": 3,
+      "evasion": 10,
+      "blocks_sight": 0
+    },
+    "X": {
+      "name": "Roccia",
+      "cost": 0,
+      "defense": 0,
+      "evasion": 0,
+      "blocks_sight": 1
+    }
+  },
+  "rows": [
+    "PPFPPPPPPWPPPPPPPPPP",
+    "PPPPPFPPPWFPPPPPPPCP",
+    "PPPPPFPPFWPPPPPPPPPP",
+    "PPPPPFPFPWPFPPPPPPPP",
+    "PPPPPPPPPWPPFPPPPPPP",
+    "PPPPPPPPPRFPPPPFPPPP",
+    "PPPRPPPPPRPPPPPPPPPP",
+    "PPRHRPPPPRPPPPPPPPPP",
+    "PPPRPPPPPRPPPPPPPPPP",
+    "PPPPPFPPPRPPPPPPPPPP",
+    "PPFPFPPPPWFPPPPPPPPP",
+    "PPPPPPPPPWCPFPPFPPPP",
+    "PPPPFPPPPWPPPFPPPPPP",
+    "PPPPPPPPFWPPFFPPPFPP"
+  ],
+  "weapons": {
+    "katana": {
+      "name": "Katana rituale",
+      "kind": "sword",
+      "power": 8,
+      "hit": 95,
+      "crit": 8,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "flame": {
+      "name": "Fiamma spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 93,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 2
+    },
+    "claw": {
+      "name": "Artiglio yokai",
+      "kind": "axe",
+      "power": 8,
+      "hit": 92,
+      "crit": 9,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "spear": {
+      "name": "Lancia",
+      "kind": "lance",
+      "power": 7,
+      "hit": 90,
+      "crit": 5,
+      "min_range": 1,
+      "max_range": 1
+    },
+    "bow": {
+      "name": "Arco rituale",
+      "kind": "bow",
+      "power": 8,
+      "hit": 94,
+      "crit": 8,
+      "min_range": 2,
+      "max_range": 3
+    },
+    "frost": {
+      "name": "Gelo spirituale",
+      "kind": "magic",
+      "power": 9,
+      "hit": 90,
+      "crit": 7,
+      "min_range": 1,
+      "max_range": 3
+    },
+    "seal": {
+      "name": "Ofuda",
+      "kind": "magic",
+      "power": 5,
+      "hit": 95,
+      "crit": 3,
+      "min_range": 1,
+      "max_range": 2
+    }
+  },
+  "abilities": {
+    "heal": {
+      "name": "Cura spirituale",
+      "effect": "heal",
+      "power": 18,
+      "range": 3,
+      "mana": 2,
+      "radius": 0,
+      "duration": 1
+    },
+    "fire": {
+      "name": "Fuoco delle anime",
+      "effect": "fire",
+      "power": 15,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "ice": {
+      "name": "Tempesta di ghiaccio",
+      "effect": "frost",
+      "power": 13,
+      "range": 3,
+      "mana": 3,
+      "radius": 1,
+      "duration": 2
+    },
+    "guard": {
+      "name": "Barriera spirituale",
+      "effect": "guard",
+      "power": 0,
+      "range": 2,
+      "mana": 2,
+      "radius": 0,
+      "duration": 2
+    }
+  },
+  "units": [
+    {
+      "id": "squire",
+      "name": "Squire",
+      "role": "Knight",
+      "side": "P",
+      "pos": [
+        3,
+        7
+      ],
+      "weapon": "katana",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 52,
+      "strength": 16,
+      "defense": 11,
+      "speed": 12,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "role": "Mage",
+      "side": "P",
+      "pos": [
+        2,
+        6
+      ],
+      "weapon": "flame",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 46,
+      "strength": 13,
+      "defense": 9,
+      "speed": 10,
+      "move": 5,
+      "max_mana": 10,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "spirit",
+      "name": "Spiritmaster",
+      "role": "Healer",
+      "side": "A",
+      "pos": [
+        2,
+        8
+      ],
+      "weapon": "seal",
+      "ability": "heal",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 43,
+      "strength": 12,
+      "defense": 9,
+      "speed": 9,
+      "move": 5,
+      "max_mana": 12,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "smith",
+      "name": "Smith",
+      "role": "Warrior",
+      "side": "P",
+      "pos": [
+        3,
+        5
+      ],
+      "weapon": "spear",
+      "ability": "guard",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 47,
+      "strength": 14,
+      "defense": 11,
+      "speed": 8,
+      "move": 5,
+      "max_mana": 8,
+      "potions": 2,
+      "tradition": "shiranui"
+    },
+    {
+      "id": "wraith",
+      "name": "Ombra",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        11,
+        5
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 28,
+      "strength": 8,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "wraith2",
+      "name": "Ombra",
+      "role": "Soldier",
+      "side": "E",
+      "pos": [
+        12,
+        9
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": -1,
+      "max_hp": 28,
+      "strength": 8,
+      "defense": 5,
+      "speed": 7,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "spider",
+      "name": "Tsuchigumo",
+      "role": "Warrior",
+      "side": "E",
+      "pos": [
+        14,
+        4
+      ],
+      "weapon": "claw",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 1,
+      "max_hp": 33,
+      "strength": 10,
+      "defense": 6,
+      "speed": 8,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    },
+    {
+      "id": "tengu",
+      "name": "Tengu",
+      "role": "Archer",
+      "side": "E",
+      "pos": [
+        16,
+        7
+      ],
+      "weapon": "bow",
+      "ability": "-",
+      "profile": "aggressive",
+      "rank": 2,
+      "max_hp": 32,
+      "strength": 10,
+      "defense": 5,
+      "speed": 9,
+      "move": 4,
+      "max_mana": 0,
+      "potions": 0,
+      "tradition": "mayakashi"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "intro",
+      "event": "start",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Tre giorni dopo la fuga dei Mayakashi. Villaggio di Mizunose, presso il fiume e il santuario degli Shiranui."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Squire e la sua scorta sono qui per indagare sul sigillo infranto. Gli abitanti hanno visto ombre muoversi tra le risaie."
+        },
+        {
+          "speaker": "Spiritmaster",
+          "text": "Io e Smith controlleremo il santuario. Squire, sei l'erede della scuola: guida la difesa del villaggio."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Maestro Shade, tutti parlano della spada come se dovesse scegliere al posto mio."
+        },
+        {
+          "speaker": "Shade",
+          "text": "Sono lo spirito custodito nella tua lama. Posso mostrarti il passato, non decidere il tuo futuro."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Sul sentiero incontrano Dakki, la regina Mayakashi in forma umana. Squire non conosce la sua identità."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Perdonami, guerriera. Cerco un villaggio vicino al fiume. Ho perso la strada."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Sono Squire, della scuola Shiranui. Qui non è sicuro dopo il tramonto. Resta vicino al santuario."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Chiamami Dakki. Ho visto delle ombre lungo il ponte. Anche voi le state cercando?"
+        },
+        {
+          "speaker": "Squire",
+          "text": "Si. Dobbiamo capire perché gli spiriti sono tornati, e impedire che attraversino il fiume."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "E se uno di loro non volesse fare del male? La tua scuola lo risparmierebbe?"
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Dakki aspetta la risposta di Squire."
+        }
+      ],
+      "choices": [
+        {
+          "label": "Prima i civili",
+          "flag": "mercy",
+          "value": 1
+        },
+        {
+          "label": "Prima gli spettri",
+          "flag": "mercy",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "reply_mercy",
+      "event": "choice",
+      "subject": "intro",
+      "threshold": 1,
+      "flag": "mercy",
+      "value": 1,
+      "lines": [
+        {
+          "speaker": "Squire",
+          "text": "Prima metterei in salvo chi rischia di essere ferito. Uno spirito che non minaccia nessuno merita di essere ascoltato."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Mi aspettavo che una Shiranui parlasse di purificazione. Non di ascolto."
+        },
+        {
+          "speaker": "Squire",
+          "text": "La nostra lama esiste per proteggere. Se la usassi senza distinguere, tradirei il suo scopo."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Allora ricordero le tue parole, Squire. Anche quando il sole sarà tramontato."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "reply_duty",
+      "event": "choice",
+      "subject": "intro",
+      "threshold": 0,
+      "flag": "mercy",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Squire",
+          "text": "Prima fermerei gli spettri. Non posso mettere a rischio il villaggio per una promessa che non posso verificare."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "E se quello spettro ti chiedesse di essere ascoltato?"
+        },
+        {
+          "speaker": "Squire",
+          "text": "Dovrebbe dimostrare di non essere una minaccia. Non dico che sia impossibile."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Capisco. Forse un giorno avro bisogno che tu mantenga questa promessa."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "ambush",
+      "event": "choice",
+      "subject": "intro",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Smith",
+          "text": "Squire! Quattro spettri sulla sponda orientale. Due si dirigono verso il passaggio!"
+        },
+        {
+          "speaker": "Spiritmaster",
+          "text": "Io resto con i feriti. Tenete gli spettri lontani dalle case!"
+        },
+        {
+          "speaker": "Squire",
+          "text": "Dakki, resta sulla sponda occidentale. Shade, Smith, con me!"
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Dakki si ritira presso il santuario. La squadra Shiranui deve attraversare il ponte e sconfiggere gli spettri."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "mid",
+      "event": "turn",
+      "subject": "P",
+      "threshold": 2,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Squire",
+          "text": "Queste creature non seguono alcun capo. Perché attaccano proprio oggi?"
+        },
+        {
+          "speaker": "Shade",
+          "text": "La magia yokai si risveglia. E la donna che hai incontrato ne porta il segno."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "boss",
+      "event": "attack",
+      "subject": "tengu",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Tengu",
+          "text": "La padrona è tornata. Il vostro tempo è finito."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Allora portami da lei. Non voglio un’altra guerra senza risposte."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "win",
+      "event": "victory",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Dakki",
+          "text": "Hai rischiato la vita per persone di cui non conosci nemmeno il nome."
+        },
+        {
+          "speaker": "Squire",
+          "text": "È quello che dovrebbe fare una spada."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "E se un giorno quella spada fosse puntata contro di me?"
+        },
+        {
+          "speaker": "Squire",
+          "text": "Prima ti chiederei perché."
+        },
+        {
+          "speaker": "Narratore",
+          "text": "Una scintilla di magia yokai si posa sulla lama di Squire, senza che lei comprenda ancora il suo significato."
+        },
+        {
+          "speaker": "Squire",
+          "text": "Se torni domani, ti mostrerò il fiume. Da piccola credevo che custodisse le stelle."
+        },
+        {
+          "speaker": "Dakki",
+          "text": "Domani... non so se potrò. Ma conserverò questo ricordo."
+        }
+      ],
+      "choices": []
+    },
+    {
+      "id": "lose",
+      "event": "defeat",
+      "subject": "*",
+      "threshold": 0,
+      "flag": "-",
+      "value": 0,
+      "lines": [
+        {
+          "speaker": "Narratore",
+          "text": "Il cammino si interrompe qui. Riprendi la battaglia e riscrivi il destino."
+        }
+      ],
+      "choices": []
+    }
+  ],
+  "lessons": [],
+  "reinforcements": {},
+  "protect": [],
+  "resonance": false,
+  "phase_hp": 0,
+  "title": "Ghost Meets Girl",
+  "hero": "squire",
+  "boss": "tengu",
+  "seed": 48,
+  "turn_limit": 40,
+  "era": "modern",
+  "objective": "rout",
+  "light": "cycle"
+}

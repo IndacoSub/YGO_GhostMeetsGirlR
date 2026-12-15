@@ -1,0 +1,90 @@
+[
+  {
+    "title": "Dalle carte al racconto",
+    "text": "In Yu-Gi-Oh!, il gioco di carte di KONAMI, si chiamano «archetipi» le famiglie di carte che condividono un nome e sono pensate per giocare insieme. Shiranui e Mayakashi sono due di queste famiglie. Le illustrazioni e le storie delle loro carte hanno ispirato il racconto che stai per leggere.\n\nQui li incontrerai nei panni di spadaccini, fabbri e spiriti. Guiderai entrambe le fazioni, in epoche diverse. Buon viaggio nella storia di Ghost Meets Girl.",
+    "image": "river",
+    "tone": "gold"
+  },
+  {
+    "title": "Le guerre dei vivi",
+    "text": "Molto tempo fa, i signori della guerra si contendevano le stesse risaie. Fra una battaglia e l’altra i contadini riparavano gli argini, ripiantavano il riso e aspettavano che qualcuno tornasse dal fronte. Spesso il raccolto durava meno della guerra.\n\nSulla strada che costeggiava il bosco c’era un santuario. Le famiglie vi lasciavano una lanterna accesa per chi doveva ritrovare la via del villaggio. Anche dalla riva opposta si poteva vedere quella luce.",
+    "image": "village",
+    "tone": "gold"
+  },
+  {
+    "title": "La lanterna di Smith",
+    "text": "Il fabbro del villaggio si faceva chiamare Smith. Di giorno raddrizzava falci e batteva chiodi. Quando suo fratello partì con un esercito, gli promise che ogni sera avrebbe acceso una lanterna. La mise sul portale del santuario, rivolta verso la strada.\n\nUna mattina, un reduce gli riportò il fermaglio del fratello. Era piegato. Smith lo raddrizzò sulla piccola incudine che usava per i chiodi. Quella sera salì ad accendere la lanterna come aveva sempre fatto.",
+    "image": "forge",
+    "tone": "fire"
+  },
+  {
+    "title": "Al di là della soglia",
+    "text": "Accanto al mondo dei vivi c’era quello degli yōkai, gli spiriti. Alcuni abitavano i boschi e osservavano gli uomini da lontano. Altri si spingevano fin dove i vivi si lasciavano dietro paura e rancore. I campi di battaglia erano pieni di entrambi.\n\nI Mayakashi erano un gruppo di quegli spiriti. Avevano imparato a varcare la soglia fra i due mondi. Di giorno si mescolavano agli uomini sotto sembianze umane. Al calar del sole potevano riprendere la forma di yōkai.",
+    "image": "moon",
+    "tone": "moon"
+  },
+  {
+    "title": "Il disegno di Yoko",
+    "text": "Yoko guidava i Mayakashi. Voleva che la sua gente potesse abitare il mondo dei vivi, più vasto del loro regno. Era disposta a conquistarlo. I suoi seguaci alimentavano le contese tra i signori della guerra. Quando un villaggio restava senza difese, la strada era aperta agli spiriti.",
+    "image": "village",
+    "tone": "moon",
+    "cast": [
+      { "name": "Yoko", "role": "Guida dei Mayakashi" },
+      { "name": "Oboro-Guruma", "role": "Carro spettrale" }
+    ]
+  },
+  {
+    "title": "Il carro sul sentiero",
+    "text": "Un mulattiere raccontò di aver visto un carro scendere dal bosco. Non aveva animali da tiro. Le ruote giravano anche dove il fango avrebbe fermato qualunque carro, e una voce lo chiamava per nome da sotto il tendone. Gli abitanti lo chiamarono Oboro-Guruma.\n\nCon il tempo arrivarono racconti di spettri con zampe di ragno, di ali al di sopra degli alberi e di ossa che si rialzavano dopo la battaglia. Erano forme diverse dello stesso popolo.",
+    "image": "moon",
+    "tone": "moon"
+  },
+  {
+    "title": "Il giovane spadaccino",
+    "text": "Un giovane samurai prese sul serio i racconti dei viandanti. Seguì le tracce degli spettri e trovò uomini pronti a riprendere una guerra che credevano finita. Qualcuno aveva parlato loro con la voce dei compagni caduti.\n\nIl samurai sapeva maneggiare la spada. Quando un colpo attraversò uno spettro e quello si ricompose dietro di lui, chiese ai sacerdoti del santuario che cosa ancora lo trattenesse fra i vivi. Da loro cominciò a imparare i riti.",
+    "image": "shrine",
+    "tone": "fire"
+  },
+  {
+    "title": "La scuola Shiranui",
+    "text": "I sacerdoti gli insegnarono a riconoscere il legame che teneva uno spirito nel mondo dei vivi. Il samurai imparò a consacrare le lame perché potessero recidere quel legame e ricacciare lo spettro oltre la soglia. Poi mostrò ad altri come farlo.\n\nDa quelle lezioni nacque la scuola Shiranui. I discepoli chiamarono il maestro «il Fondatore». Insegnava loro a mettere al riparo chi era in pericolo, anche quando il nemico poteva essere raggiunto con un solo affondo.",
+    "image": "river",
+    "tone": "gold"
+  },
+  {
+    "title": "Due mani sulla stessa lama",
+    "text": "Smith bussò al santuario con una lama avvolta nella tela. Voleva che altri potessero tornare a casa con l’aiuto dell’acciaio che lui sapeva forgiare. Il maestro dei riti, Spiritmaster, la prese fra le mani e gli chiese di aspettare.\n\nAll’alba Smith lo trovò ancora al lavoro. Spiritmaster aveva passato la notte a consacrare la lama. Fu la prima di molte. Da allora il fabbro lavorò per la scuola, e il maestro dei riti preparò ogni arma prima che fosse portata in battaglia.",
+    "image": "forge",
+    "tone": "fire"
+  },
+  {
+    "title": "La vedetta",
+    "text": "Solitaire, un incantatore degli Shiranui, conosceva il sentiero meglio di tutti. Al margine del bosco accendeva piccole fiamme per indicare ai viandanti dove attraversare il torrente. Con lo stesso fuoco sapeva stanare gli spiriti nascosti fra gli alberi.\n\nUna sera vide qualcosa di insolito. Gli uomini che scendevano dalla montagna si fermarono tutti insieme quando il sole toccò le creste. Dal fondo del bosco arrivò il cigolio di un carro. Solitaire lasciò la vedetta e corse al santuario.",
+    "image": "village",
+    "tone": "fire"
+  },
+  {
+    "title": "Quattro al santuario",
+    "text": "Il Fondatore ascoltò Solitaire e mandò a svegliare il villaggio. Spiritmaster prese le lame consacrate. Smith si caricò la lancia sulla spalla. Erano in quattro e avevano il tempo di preparare una sola difesa, davanti al portale per cui passava la strada.",
+    "image": "shrine",
+    "tone": "fire",
+    "cast": [
+      { "name": "Fondatore", "role": "Maestro degli Shiranui" },
+      { "name": "Smith", "role": "Fabbro" },
+      { "name": "Spiritmaster", "role": "Maestro dei riti" },
+      { "name": "Solitaire", "role": "Incantatore del fuoco" }
+    ]
+  },
+  {
+    "title": "Una luce per chi resta",
+    "text": "Le prime famiglie conoscevano il sentiero per il riparo. Le ultime sarebbero arrivate al buio. Una bambina chiese a Smith come avrebbero fatto a trovare la svolta dopo il santuario. Lui le mostrò il portale e le disse di cercare una luce lassù.\n\nSalì i gradini con la lanterna del fratello. Aveva passato tante notti ad aspettare qualcuno che non sarebbe tornato. Quella sera bastava resistere fino all’alba per vedere gli ultimi attraversare il sentiero.",
+    "image": "river",
+    "tone": "gold"
+  },
+  {
+    "title": "Fino all’alba",
+    "text": "Smith appese la lanterna al portale. Mentre il Fondatore prendeva posto sul sentiero, dietro di loro si sentivano ancora i passi delle famiglie in cammino. Dal bosco rispose il cigolio delle ruote di Oboro-Guruma.\n\nLa prima battaglia inizia qui. Guiderai i quattro Shiranui. Tieni in vita il Fondatore per due turni, oppure respingi tutti gli assalitori prima che sorga il sole.",
+    "image": "vigil",
+    "tone": "fire"
+  }
+]
