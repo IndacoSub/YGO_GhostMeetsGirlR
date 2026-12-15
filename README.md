@@ -4,9 +4,15 @@
 
 *Ghost Meets Girl — Il patto dell’alba* è un gioco tattico a turni 2D ambientato nell'universo narrativo di Yu-Gi-Oh!. La campagna si sviluppa in dieci capitoli e racconta le origini del conflitto tra Mayakashi e Shiranui, gli archetipi coinvolti e le ragioni che spingono quattro difensori a proteggere il santuario.
 
-**AI-assisted development.** L'intelligenza artificiale è stata utilizzata per la realizzazione del progetto nel suo complesso, contribuendo alla scrittura e alla revisione del codice, degli strumenti e della documentazione, alla creazione dei dialoghi, alla generazione degli asset visivi, compresi quelli derivati da artwork ufficiali di KONAMI, e alla composizione della musica e alla realizzazione degli effetti visivi.
+>**AI-assisted development.** L'intelligenza artificiale è stata utilizzata per la realizzazione del progetto nel suo complesso, contribuendo alla scrittura e alla revisione del codice, degli strumenti e della documentazione, alla creazione dei dialoghi, alla generazione degli asset visivi, compresi quelli derivati da artwork ufficiali di KONAMI, e alla composizione della musica e alla realizzazione degli effetti visivi.
 
----
+## Canon?
+
+**Canonicità e contenuti originali.**
+
+La storia combina elementi e riferimenti tratti dal lore ufficiale di Yu-Gi-Oh! con personaggi, dialoghi, eventi e sviluppi narrativi originali, creati appositamente per il gioco.
+
+I contenuti originali non fanno parte della continuity ufficiale.
 
 ## Giocare
 
@@ -14,7 +20,7 @@
 
 **Windows 10/11 — x64**
 
-[Scarica Ghost Meets Girl 0.15.2](../downloads/GhostMeetsGirl-0.15.2-Windows-x64.zip) — build realizzata con l'ausilio di Codex AI.
+[Scarica Ghost Meets Girl 0.15.2](downloads/GhostMeetsGirl-0.15.2-Windows-x64.zip) — build realizzata con l'ausilio di Codex AI.
 
 Estrai interamente lo ZIP e avvia `GhostMeetsGirl.exe`. Il file `GhostMeetsGirl.pck` deve rimanere nella stessa cartella dell'eseguibile.
 
@@ -29,8 +35,6 @@ Il gioco supporta mouse e tastiera e controller.
 - **Controller:** usa la croce direzionale o la levetta sinistra per navigare. I pulsanti frontali gestiscono conferma, annullamento, selezione dei bersagli e avanzamento delle fasi.
 
 La configurazione dei pulsanti viene adattata al controller rilevato.
-
-Per una descrizione completa dei controlli, consulta il [manuale di gioco](docs/MANUALE.md).
 
 ### Grafica e visualizzazione
 
@@ -52,15 +56,13 @@ La storia è composta da dieci capitoli, ciascuno con ambientazioni, meccaniche 
 
 È possibile utilizzare **Salta capitolo** durante i dialoghi e dal menu di battaglia, fino al capitolo IX. La funzione porta alla missione successiva mantenendo la difficoltà e le scelte già registrate nella campagna.
 
-Per conoscere le meccaniche specifiche delle missioni, gli eventi narrativi e le trasformazioni, consulta il [manuale di gioco](docs/MANUALE.md).
-
 ---
 
 ## Prova Android
 
 È disponibile una versione di prova per Android con interfaccia verticale adattiva.
 
-[Scarica l'APK Android arm64 — Debug](../downloads/GhostMeetsGirl-0.15.2-Android-arm64-debug.apk)
+[Scarica l'APK Android arm64 — Debug](downloads/GhostMeetsGirl-0.15.2-Android-arm64-debug.apk)
 
 L'interfaccia dispone le informazioni sopra il campo di battaglia e i comandi nella parte inferiore dello schermo. Si adatta alle proporzioni del display e rispetta l'area sicura comunicata dal sistema operativo.
 
@@ -116,7 +118,7 @@ I file generati vengono raccolti in `remake/exports/`.
 
 ### Codice sorgente
 
-[Scarica il pacchetto sorgente](../downloads/GhostMeetsGirl-0.15.2-Source.zip).
+[Scarica il pacchetto sorgente](downloads/GhostMeetsGirl-0.15.2-Source.zip).
 
 Il pacchetto contiene il progetto Godot, gli script, i dati, gli asset utilizzati dal remake, gli strumenti di sviluppo e le note di provenienza.
 
